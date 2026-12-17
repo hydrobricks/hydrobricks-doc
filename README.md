@@ -1,0 +1,1 @@
+This repository is archived: the hydrobricks documentation now lives in the docs/ (https://github.com/hydrobricks/hydrobricks/tree/dev/docs) folder of the main hydrobricks (https://github.com/hydrobricks/hydrobricks) repository (with its full history) and is published at https://hydrobricks.readthedocs.io.
